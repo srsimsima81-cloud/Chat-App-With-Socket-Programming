@@ -1,0 +1,86 @@
+# ==============================
+# Java Build Files
+# ==============================
+
+*.class
+*.jar
+*.war
+*.ear
+
+bin/
+build/
+out/
+target/
+
+
+# ==============================
+# IDE Files
+# ==============================
+
+# VS Code
+.vscode/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+
+# ==============================
+# OS Generated Files
+# ==============================
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
+
+
+# ==============================
+# Logs
+# ==============================
+
+# Ignore generated logs
+logs/*.txt
+
+# Keep folder structure
+!logs/.gitkeep
+
+
+# ==============================
+# Temporary Files
+# ==============================
+
+*.tmp
+*.temp
+*.bak
+*.swp
+
+
+# ==============================
+# Java Package Files
+# ==============================
+
+*.zip
+
+
+# ==============================
+# Environment / Secrets
+# ==============================
+
+.env
+*.properties
+
+
+# ==============================
+# Generated Documentation
+# ==============================
+
+docs/generated/
